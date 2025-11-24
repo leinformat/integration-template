@@ -1,0 +1,1 @@
+export const parseQueryArray = (value) => value ? value.split(",").map(v => v.trim()) : [];

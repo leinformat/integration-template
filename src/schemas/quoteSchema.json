@@ -1,0 +1,33 @@
+{
+  "contact": {
+    "properties": {
+      "id": "159499621256"
+    }
+  },
+  "lineItems": [
+    {
+      "properties": {
+        "quote_generator_id": "4698764654654",
+        "name": "UX Design Package",
+        "overall": "IG VISION",
+        "firstlite": "SB70/SNR62/27-HS/T",
+        "interlayer": ".030 SGP",
+        "secondlite": "SB70/SNR62/27-HS/T",
+        "interlayer_2nd": ".030 SGP",
+        "product_width": 0,
+        "product_height": 0,
+        "quantity": 1,
+        "product_sqft": 0
+      }
+    }
+  ],
+  "quote": {
+    "properties": {
+      "hs_title": "Test Quote",
+      "hs_expiration_date": "2025-10-30",
+      "status": "DRAFT",
+      "hs_sender_email": "hubspot@hubspot.com",
+      "quote_generator_id": "4698764654654"
+    }
+  }
+}
